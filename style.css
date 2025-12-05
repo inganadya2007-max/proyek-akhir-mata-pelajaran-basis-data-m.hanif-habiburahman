@@ -1,0 +1,193 @@
+/* =====================================================
+      DARK MODE GLOBAL
+===================================================== */
+body {
+    background: #0d1326;
+    color: #e6e9f2;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    transition: 0.25s ease;
+}
+
+a {
+    color: #7aa2ff;
+    text-decoration: none;
+}
+a:hover {
+    color: #a8c1ff;
+}
+
+/* =====================================================
+      PAGE LAYOUT
+===================================================== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;  /* Tengah */
+}
+
+.center-text {
+    text-align: center;
+}
+
+/* =====================================================
+      DASHBOARD MENU
+===================================================== */
+.dashboard-menu {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.menu-box {
+    background: #19223d;
+    padding: 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    text-align: center;
+    border: 1px solid #243258;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.55);
+    width: 180px;
+}
+
+.menu-box:hover {
+    transform: scale(1.06);
+    background: #222f54;
+}
+
+.menu-icon {
+    font-size: 55px;
+    margin-bottom: 10px;
+    color: #7aa2ff;
+}
+
+.menu-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* =====================================================
+      BUTTONS
+===================================================== */
+.btn-modern {
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: none;
+    background: #415cd8;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-modern:hover {
+    background: #536dff;
+    transform: scale(1.05);
+}
+
+.btn-danger {
+    padding: 10px 20px;
+    background: #d84040;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-danger:hover {
+    background: #ff5b5b;
+    transform: scale(1.05);
+}
+
+/* Grup tombol sejajar */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+/* =====================================================
+      TABLE
+===================================================== */
+.table-modern {
+    background: #161d33;
+    border-radius: 14px;
+    overflow: hidden;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.table-modern table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-modern thead {
+    background: #415cd8;
+    color: #fff;
+}
+
+.table-modern th,
+.table-modern td {
+    padding: 14px;
+    text-align: center;
+}
+
+.table-modern tbody tr:hover {
+    background: #1f2a4a;
+}
+
+.aksi-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* =====================================================
+      FORM INPUTS
+===================================================== */
+input, select {
+    background: #0f152b;
+    color: #e6e9f2;
+    border: 1px solid #2a3b61;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: 10px auto;
+}
+
+input:focus, select:focus {
+    border-color: #536dff;
+    box-shadow: 0 0 7px rgba(83,109,255,0.6);
+}
+
+/* FORM WRAPPER */
+.form-container {
+    background: #161d33;
+    padding: 25px;
+    border-radius: 18px;
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.45);
+}
+
+
+
+/* =====================================================
+      TITLES
+===================================================== */
+h1, h2, h3 {
+    font-weight: 700;
+    color: #dbe4ff;
+    text-align: center;
+}
